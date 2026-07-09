@@ -108,7 +108,7 @@ class KhurramSaeed {
 
   List<String> get currentlyDoing => [
     " Building Flutter cross-platform apps",
-    " 3rd Year CS Student grinding algorithms",
+    " Final Year CS Student grinding algorithms",
     " Exploring Firebase & REST APIs",
     " Looking for cool people to collaborate with" 🤝,
   ];
