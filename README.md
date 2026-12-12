@@ -1,396 +1,227 @@
-
-<!-- =========================================================
-     KHURRAM SAEED | GITHUB PROFILE
-     THE DARK KNIGHT OF FLUTTER
-     Theme: Gotham Black / Silver / Electric Blue
-========================================================== -->
-
-<!-- ===================== HERO SECTION ===================== -->
+<!--
+  ╔══════════════════════════════════════════════════╗
+  ║   Khurram Saeed — GitHub Profile README          ║
+  ║   Flutter Developer · Peshawar, PK               ║
+  ║   Crafted to make every visitor say "WOW" 👑     ║
+  ╚══════════════════════════════════════════════════╝
+-->
 
 <div align="center">
 
-  <!-- Animated Batman Banner -->
-  <img
-    src="https://media1.tenor.com/m/e3NKI1hgQ3MAAAAd/batman-animated.gif"
-    width="100%"
-    alt="Batman animated on a Gotham rooftop"
-  />
-
-  <!-- Cinematic Name Banner -->
-  <img
-    src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=115&section=header&text=KHURRAM%20SAEED&fontSize=43&fontColor=C9D1D9&fontAlignY=42&desc=THE%20DARK%20KNIGHT%20OF%20FLUTTER&descSize=15&descColor=58A6FF&descAlignY=76"
-    width="100%"
-    alt="Khurram Saeed - The Dark Knight of Flutter"
-  />
-
-  <br/>
-
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=750&lines=FLUTTER+MOBILE+APP+DEVELOPER;DART+%7C+CROSS-PLATFORM+ENGINEERING;TURNING+IDEAS+INTO+MOBILE+EXPERIENCES;BUILDING+THE+FUTURE%2C+ONE+WIDGET+AT+A+TIME;WELCOME+TO+MY+DIGITAL+GOTHAM."
-    alt="Developer typing animation"
-  />
-
-  <br/><br/>
-
-  <img src="https://img.shields.io/badge/ROLE-FLUTTER%20DEVELOPER-161B22?style=for-the-badge&logo=flutter&logoColor=58A6FF"/>
-  <img src="https://img.shields.io/badge/LOCATION-PESHAWAR%2C%20PK-161B22?style=for-the-badge&logo=googlemaps&logoColor=58A6FF"/>
-  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20COLLABORATE-161B22?style=for-the-badge&logo=github&logoColor=58A6FF"/>
-
-  <br/><br/>
-
-  **"It's not about how you fall. It's about how you rise, debug, and deploy."**
-
-  <br/>
-
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=30363D&height=2&section=header" width="90%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,50:1a1b27,100:00B4D8&height=220&section=header&text=Khurram%20Saeed&fontSize=55&fontColor=ffffff&fontAlignY=40&fontAlign=50&desc=Flutter%20Developer%20%7C%20CS%20Student%20%7C%20Peshawar%20%F0%9F%87%B5%F0%9F%87%B0&descAlignY=60&descSize=20&descAlign=50&animation=twinkling" />
 
 </div>
 
-<!-- ===================== INTRODUCTION ===================== -->
-
-## 🦇 01. THE IDENTITY
-
-> **GOTHAM DATABASE // DEVELOPER PROFILE**
-
-Hey, I'm **Khurram Saeed** — a Flutter Mobile App Developer from Peshawar, Pakistan.
-
-I build cross-platform mobile applications, transform UI designs into functional experiences, and enjoy solving problems through code.
-
-I believe great applications aren't just about beautiful interfaces. They're about performance, functionality, usability, and the small details that make an experience memorable.
-
-- 📱 Focused on **Flutter Mobile App Development**
-- ⚡ Working with **Flutter & Dart**
-- 🎨 Passionate about clean UI and pixel-perfect interfaces
-- 🔌 Exploring API integrations and Firebase
-- 🧠 Strengthening problem-solving skills with C++
-- 🤝 Open to interesting projects and collaborations
-
 <div align="center">
 
-  <br/>
+### *"Quiet in person. Productive in silence. Loud in commits."* 😄
 
-  <img src="https://img.shields.io/badge/IDENTITY-SECRET%20IDENTITY-161B22?style=for-the-badge&logo=github&logoColor=58A6FF"/>
-  <img src="https://img.shields.io/badge/MISSION-BUILD%20SOMETHING%20GREAT-161B22?style=for-the-badge&logo=target&logoColor=58A6FF"/>
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00B4D8&center=true&vCenter=true&width=580&lines=of+all+the+profiles+in+the+world...+you+found+mine+%F0%9F%91%8B;Welcome+%E2%80%94+I%27m+Khurram+Saeed;Flutter+Developer+from+Peshawar+%F0%9F%87%B5%F0%9F%87%B0;Building+Cross-Platform+Apps+%F0%9F%92%99;I+Don%27t+Follow+a+Schedule...;I+Follow+Inspiration+%E2%9C%A8;Open+to+Collaborate+%F0%9F%A4%9D;Warning%3A+May+Cause+Collaboration+%F0%9F%98%84" alt="Typing SVG" />
+
+<br/><br/>
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
 ---
 
-<!-- ===================== SUPERPOWERS ===================== -->
+<br/>
 
-## ⚡ 02. MY SUPERPOWERS
+##  Welcome, You Found Me!
 
-> **BATCAVE // ABILITY CONFIGURATION**
+> *I don't wait for motivation. I wait for inspiration —*
+> *and when it hits at midnight, I don't sleep.* 🌙
 
-I don't have a utility belt, but I have a development stack.
+I'm **Khurram Saeed** — a Flutter developer from the City of Flowers, **Peshawar 🇵🇰**
+I build apps quietly, ship them proudly, and debug them with `print()` — no shame whatsoever. 😄
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-### ⚡ Cross-Platform Engineering
-
-**Primary Superpower**
-
-Building mobile experiences using Flutter and Dart.
-
-<img src="https://img.shields.io/badge/FLUTTER-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/DART-0175C2?style=flat-square&logo=dart&logoColor=white"/>
-
-    </td>
-    <td width="50%" valign="top">
-
-### 🎨 UI Craftsmanship
-
-**Design Precision**
-
-Turning designs into clean, responsive interfaces.
-
-<img src="https://img.shields.io/badge/PIXEL--PERFECT-161B22?style=flat-square&logo=figma&logoColor=58A6FF"/>
-<img src="https://img.shields.io/badge/RESPONSIVE%20UI-161B22?style=flat-square&logo=flutter&logoColor=58A6FF"/>
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### 🔌 API Integration
-
-**Connectivity Skills**
-
-Connecting applications with external services and APIs.
-
-<img src="https://img.shields.io/badge/REST%20API-161B22?style=flat-square&logo=postman&logoColor=58A6FF"/>
-<img src="https://img.shields.io/badge/FIREBASE-161B22?style=flat-square&logo=firebase&logoColor=58A6FF"/>
-
-    </td>
-    <td width="50%" valign="top">
-
-### 💾 Data Management
-
-**Persistence Skills**
-
-Working with structured local application data.
-
-<img src="https://img.shields.io/badge/SQLITE-161B22?style=flat-square&logo=sqlite&logoColor=58A6FF"/>
-<img src="https://img.shields.io/badge/DATABASES-161B22?style=flat-square&logo=databricks&logoColor=58A6FF"/>
-
-    </td>
-  </tr>
-</table>
+**What makes me different?**
+I don't just write code. I have full conversations with it. Sometimes it listens. Sometimes it doesn't. But we always figure it out. 💙
 
 ---
 
-<!-- ===================== TECHNOLOGY ARSENAL ===================== -->
+<br/>
 
-## 🛠️ 03. THE DEVELOPER ARSENAL
+<table><tr><td valign="top" width="55%">
 
-> **BATCAVE // EQUIPMENT INVENTORY**
+##  A Little About Me
 
-### Primary Weapons — Languages
+-  **CS Student** — 3rd Year, still learning, always building
+- 📍 From **Peshawar, Pakistan** 🇵🇰 
+-  **Flutter** is my love language
+-  **C++** taught me patience. Flutter gave me results.
+-  I code *whenever inspiration hits* — terrible timing, amazing output ⚡ 
+-  Fun fact: I debug with **print()** and I will **not** apologize for it 😄
+-  Always open to collaborate — especially if your idea sounds crazy enough 🤝
+- ☕ Chai is not optional. It is infrastructure.
 
-<div align="center">
+</td><td valign="top" width="45%">
 
-  <img src="https://skillicons.dev/icons?i=dart,flutter,cpp&theme=dark" alt="Dart Flutter C++"/>
+## 🛠 Tech Stack
 
-</div>
+**Mobile Development**
 
-### Development Equipment
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 
-<div align="center">
+**Languages**
 
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,firebase,sqlite&theme=dark" alt="Development tools"/>
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 
-</div>
+**Tools**
 
-### Current Exploration
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
 
-<div align="center">
+**Currently Exploring 🔭**
 
-  ![REST API](https://img.shields.io/badge/REST_APIs-161B22?style=for-the-badge&logo=postman&logoColor=58A6FF)
-  ![Firebase](https://img.shields.io/badge/Firebase-161B22?style=for-the-badge&logo=firebase&logoColor=58A6FF)
-  ![SQLite](https://img.shields.io/badge/SQLite-161B22?style=for-the-badge&logo=sqlite&logoColor=58A6FF)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![REST API](https://img.shields.io/badge/REST_API-00B4D8?style=flat-square&logoColor=white)
 
-</div>
+</td></tr></table>
+
+<br/>
 
 ---
 
-<!-- ===================== CURRENT MISSION ===================== -->
+<br/>
 
-## 🎯 04. CURRENT MISSION
-
-> **MISSION CONTROL // ACTIVE OPERATIONS**
+##  What I'm Up To
 
 ```dart
 class KhurramSaeed {
+  final String role     = "Flutter Developer";
+  final String location = "Peshawar, Pakistan 🇵🇰";
+  final String status   = "Building something cool... probably";
+  final String mood     = "Inspired (at 2AM as usual) 🌙";
 
-  final String role = "Flutter Mobile App Developer";
+  String get funFact => "I debug with print() and ship great apps anyway 😄";
 
-  final String location = "Peshawar, Pakistan";
-
-  final List<String> primaryStack = [
-    "Flutter",
-    "Dart",
-    "C++"
+  List<String> get currentlyDoing => [
+    " Building Flutter cross-platform apps",
+    " Final Year CS Student grinding algorithms",
+    " Exploring Firebase & REST APIs",
+    " Looking for cool people to collaborate with" 🤝,
   ];
-
-  final List<String> exploring = [
-    "Firebase",
-    "REST APIs",
-    "SQLite",
-    "Clean Architecture"
-  ];
-
-  final List<String> objectives = [
-    "Build beautiful mobile applications",
-    "Improve development architecture",
-    "Master Flutter ecosystem",
-    "Create meaningful digital experiences"
-  ];
-
-  String get philosophy =>
-      "Build with purpose. Improve with every commit.";
-
 }
 ```
 
-**Current objectives:**
-
-- 🔹 Developing and improving Flutter applications.
-- 🔹 Exploring better app architecture and state management.
-- 🔹 Improving UI performance and responsiveness.
-- 🔹 Learning and implementing backend integrations.
-- 🔹 Building projects that solve real-world problems.
-
 ---
 
-<!-- ===================== PROJECTS ===================== -->
-
-## 🚀 05. PROJECT SHOWCASE
-
-> **GOTHAM ARCHIVES // DEVELOPMENT LOG**
-
-Every project is another opportunity to learn something new.
+<br/>
 
 <div align="center">
 
-  <a href="https://github.com/khurramdevs?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-161B22?style=for-the-badge&logo=github&logoColor=58A6FF"/>
-  </a>
+## 📊 GitHub Stats
+
+<br/>
+
+<table><tr>
+<td>
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=khurramdevs&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+
+</td><td>
+
+[![Streak](https://github-readme-streak-stats.herokuapp.com?user=khurramdevs&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+</td></tr></table>
+
+<br/>
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=khurramdevs&layout=compact&theme=tokyonight&hide_border=true)
+
+<br/><br/>
+
+## 🏆 GitHub Trophies
+
+<img src="https://github-trophies.vercel.app/?username=khurramdevs&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
+
+<br/><br/>
+
+## 📈 Contribution Graph
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=khurramdevs&theme=tokyo-night&hide_border=true&area=true)
 
 </div>
 
 <br/>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-### 📱 Mobile App Development
-
-Flutter applications with responsive interfaces and functional features.
-
-**Focus:** Flutter · Dart · UI/UX
-
-    </td>
-    <td width="50%" valign="top">
-
-### ⚙️ Development Experiments
-
-Exploring APIs, databases, architecture, and new technologies.
-
-**Focus:** Firebase · SQLite · REST APIs
-
-    </td>
-  </tr>
-</table>
-
 ---
 
-<!-- ===================== GITHUB STATISTICS ===================== -->
+<br/>
 
-## 📊 06. GITHUB INTELLIGENCE
-
-> **BATCOMPUTER // PERFORMANCE ANALYSIS**
+##  My Developer Philosophy
 
 <div align="center">
 
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=khurramdevs&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF"
-    height="175"
-    alt="GitHub Statistics"
-  />
-
-  <img
-    src="https://streak-stats.demolab.com?user=khurramdevs&background=0D1117&border=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&hide_border=true"
-    height="175"
-    alt="GitHub Contribution Streak"
-  />
-
-  <br/><br/>
-
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=khurramdevs&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"
-    height="165"
-    alt="Most Used Programming Languages"
-  />
+| 💡 | *"First, understand the problem. Then write the code."* |
+|---|---|
+| 🔥 | *"Inspiration doesn't knock — it shows up uninvited at midnight with a great idea."* |
+| 😄 | *"And if all else fails... Google it. We ALL do."* |
 
 </div>
 
 ---
 
-<!-- ===================== CONTRIBUTION GRAPH ===================== -->
+<br/>
 
-## 📈 07. ACTIVITY SURVEILLANCE
+## 🎯 My Developer Personality
 
-> **GOTHAM SIGNAL // CONTRIBUTION MONITOR**
-
-<div align="center">
-
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=khurramdevs&bg_color=0D1117&color=8B949E&line=58A6FF&point=C9D1D9&area=true&hide_border=true"
-    width="100%"
-    alt="GitHub Contribution Activity Graph"
-  />
-
-</div>
+```
+Quiet in Person          ████████████████████  100%
+Productive in Silence    ███████████████░░░░░   65%
+Funny & Chill            ████████████░░░░░░░░   60%
+Debugging with print()   ████████████████████  100%  (no regrets)
+Chai Consumption         ████████████████████  100%  (critical)
+Pushing at 2AM           ██████████████░░░░░░   50%
+```
 
 ---
 
-<!-- ===================== DEVELOPER PHILOSOPHY ===================== -->
-
-## 🧠 08. THE DARK KNIGHT CODE
+<br/>
 
 <div align="center">
 
-  | SYMBOL | DEVELOPER PRINCIPLE |
-  |:---:|:---|
-  | 🦇 | Stay focused. Keep building. |
-  | ⚡ | Every bug is an opportunity to improve. |
-  | 🎯 | Understand the problem before writing code. |
-  | 🔥 | Consistency beats temporary motivation. |
-  | 💻 | Build applications people actually love to use. |
+## 🤝 Let's Connect — I Don't Bite 😄
 
-  <br/>
+*Seriously though, if you have a cool idea, a project, or just want to talk Flutter —*
+*my DMs are open and I actually reply.* 👇
 
-  **"A great developer doesn't just write code. They create solutions."**
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect!-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/khurram-saeed-68852932b)
+[![Gmail](https://img.shields.io/badge/Gmail-Drop_a_Mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khurramsaeed934@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khurramdevs)
+
+<br/>
+
+![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=khurramdevs.khurramdevs)
 
 </div>
 
----
-
-<!-- ===================== CONTACT ===================== -->
-
-## 🤝 09. ACTIVATE THE BAT-SIGNAL
-
-> **GOTHAM COMMUNICATION SYSTEM // CONNECTION AVAILABLE**
-
-Have a mobile app idea? Need a Flutter collaborator? Want to discuss development?
-
-Let's connect.
-
-<div align="center">
-
-  <a href="https://linkedin.com/in/khurram-saeed-68852932b">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF"/>
-  </a>
-
-  <a href="mailto:khurramsaeed934@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-CONTACT%20ME-161B22?style=for-the-badge&logo=gmail&logoColor=58A6FF"/>
-  </a>
-
-  <a href="https://github.com/khurramdevs">
-    <img src="https://img.shields.io/badge/GITHUB-FOLLOW-161B22?style=for-the-badge&logo=github&logoColor=58A6FF"/>
-  </a>
-
-  <br/><br/>
-
-  <img src="https://komarev.com/ghpvc/?username=khurramdevs&color=1F6FEB&style=for-the-badge&label=PROFILE+VISITORS" alt="Profile visitors"/>
-
-</div>
+<br/>
 
 ---
 
-<!-- ===================== FOOTER ===================== -->
+<br/>
 
 <div align="center">
 
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=140&section=footer&text=THE%20NIGHT%20IS%20YOUNG.&fontSize=24&fontColor=C9D1D9&fontAlignY=65"
-    width="100%"
-    alt="Gotham themed footer"
-  />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B6,100:00B4D8&height=120&section=footer&text=Thanks%20for%20visiting!%20You%20are%20awesome%20👑&fontSize=18&fontColor=ffffff&fontAlignY=65&animation=fadeIn" />
 
-  **KHURRAM SAEED**
+*If something here made you smile — mission accomplished.* 😄
+*If something impressed you — let's talk.* 🤝
 
-  <img src="https://img.shields.io/badge/BUILT%20WITH-FLUTTER%20%26%20PASSION-161B22?style=for-the-badge&logo=flutter&logoColor=58A6FF"/>
-
-  <br/><br/>
-
-  *"The code never sleeps. Neither does Gotham."* 🦇
-
-  <br/>
-
-  **⭐ Thanks for visiting my corner of Gotham!**
+⭐ If you find my work helpful, a star means the world to me!
 
 </div>
